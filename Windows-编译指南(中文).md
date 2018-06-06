@@ -10,7 +10,7 @@
 7. 配置 nodejs 环境变量，在dos/ps中执行：
 ```
 yarn config set python python2.7
-yarn msvs_version 2015 --global
+yarn config set msvs_version 2015 --global
 ```
 `注意：“上边的vs版本”需和安装的visual studio 版本一致，如果安装的为2017，则填“2017”`  
 
