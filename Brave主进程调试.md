@@ -7,4 +7,8 @@
 To start debugging, open the following URL in Chrome:
     chrome-devtools://devtools/bundled/inspector.html?experiments=true&v8only=true&ws=127.0.0.1:5858/02b6b317-47d4-4a6a-80c7-b2c6de83182c-4a6a-80c7-b2c6de83182c
 ```
-
+**扫码，打钱！**
+<div>
+<img src="https://zenglo.github.io/share/donate/weixin.jpg" width="300" />
+<img src="https://zenglo.github.io/share/donate/zhifubao.jpg" width="300" />
+</div>
